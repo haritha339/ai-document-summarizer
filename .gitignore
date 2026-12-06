@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+Lib/
+Scripts/
+etc/
+share/
+pyvenv.cfg
+__pycache__/
+*.py[cod]
